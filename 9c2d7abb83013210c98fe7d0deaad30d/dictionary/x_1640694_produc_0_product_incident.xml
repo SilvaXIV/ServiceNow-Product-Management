@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="20f48f3783413210c98fe7d0deaad33f" extends="task" label="Product Incident" max_length="40" name="x_1640694_produc_0_product_incident" type="collection">
+        <element label="Product Version" max_length="32" name="product_version" reference="x_1640694_produc_0_product_version" type="reference"/>
+        <element label="Customer Name" max_length="40" name="customer_name" type="string"/>
+        <element label="Customer Email" max_length="40" name="customer_email" type="string"/>
+        <element label="Resolution Notes" max_length="40" name="resolution_notes" type="journal_input"/>
+        <element label="Product" max_length="32" name="product" reference="x_1640694_produc_0_product_table" type="reference"/>
+    </element>
+</database>

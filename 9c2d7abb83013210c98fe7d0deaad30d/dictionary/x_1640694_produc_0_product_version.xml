@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="e053cbb383413210c98fe7d0deaad328" label="Product Version" max_length="40" name="x_1640694_produc_0_product_version" type="collection">
+        <element display="true" label="Version Name" max_length="40" name="version_name" type="string"/>
+        <element label="Notes" max_length="40" name="notes" type="string"/>
+        <element label="Product" max_length="32" name="product" reference="x_1640694_produc_0_product_table" type="reference"/>
+        <index name="index">
+            <element name="product"/>
+        </index>
+    </element>
+</database>
